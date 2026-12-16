@@ -1,0 +1,22 @@
+{
+  ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+  ".github/workflows/verify.yml": "b79918970b5d9954bc1298a3a018458cf68fa96bdc7a58dfacd13330d9e49463",
+  ".gitignore": "71504aa145a3e74057c2f2eb5990c8c27b72084aa4733c2aa4d7d6b6bca1b32a",
+  "CITATION.cff": "66adfc69d4b29b11c985ea3a21b9441266671d00abffa374631541079a1692d2",
+  "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+  "README.md": "93b172780549a24f318b821ca80dad4951fc09787a0e9a539aed4c081d82f80a",
+  "SpernerBrouwer.lean": "6e554442df1bd4d3346664c62204491c154b4c1f483fe11dcbc734269d4ee547",
+  "SpernerBrouwer/Cells.lean": "264ee17b16cde0ca4e4c696c23467ea1587c5d16ca2762841f1553bc3c061436",
+  "SpernerBrouwer/Chains.lean": "9f74b13a49c884d520bea9cc5749ea1f2cb427445952a12b89dcbe024f358ce5",
+  "SpernerBrouwer/Convex.lean": "03e1802c6447e54b49779e8c9ca4f7d42b14a0f2f0ebe89642a1bc2c818b7978",
+  "SpernerBrouwer/Simplex.lean": "a9746a9ec99ca437606e05c4eed64de1a553fdf39479e77a0231e83fba3a7389",
+  "SpernerBrouwer/Sperner.lean": "1f980ee7b0d6916322966e0313c858a4f74285117e77469325b237b7a705b5a6",
+  "SpernerBrouwer/StandardSimplex.lean": "249f20ccb076700bb52be4a4d6faa0a9edcab7a97fe9237358a52422f8ad4829",
+  "SpernerBrouwer/Subdivision.lean": "70e039679960391cc1295a1fa02e1681c7b29ea53754b29deeb1a0f5faa85eb1",
+  "lake-manifest.json": "2c41e5169746eedd1dcfb177bb6026defadeebafab583fd3212065e0876dd4b3",
+  "lakefile.toml": "a62eceea888232bd55bc72b956f665df649d090535f9b53556bcf35255145d86",
+  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "scripts/Inspect.lean.in": "36e80ae9b2831ac6eebb43d43644d8c039de8957d7e91650797135a9df3fe27f",
+  "scripts/audit.py": "1061e3028f048a09071ea6890667a34456a06f0b1652781a17f4f780ecc20798",
+  "scripts/declarations.json": "434e01b7d4b5739111861b74b9ce365b2a0a9133c988d0b2e686c924f543efeb"
+}
